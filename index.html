@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toury's</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body>
+  <!-- nav part start -->
+  <nav>
+    <div class="container nav_wrapper">
+      <div class="logoOne">
+        <img src="./pictures/toury.png" alt="Toury's Logo">
+      </div>
+      <div class="menu-item"> 
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About us</a></li>
+          <li><a href="#">Information</a></li>
+          <li><a href="#">Culture</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav> 
+  <!-- nav part end -->
+
+  <!-- banner part start -->
+  <section id="banner">
+    <div class="container">
+      <div class="banner-text">
+        <h3>Explore the Nature Beauty</h3>
+        <h1><span>Discover</span> Wonderful Indonesia</h1>
+      </div>
+    </div>
+  </section>
+  <!-- banner part end -->
+
+  <!-- holiday part start -->
+  <section id="holiday">
+    <div class="container holiday-content">
+      <div>
+        <img src="./pictures/cover 2.jpg" alt="Holiday Cover">
+      </div>
+      <div>
+        <h5>East Nusa Tenggara</h5>
+        <h2>Have you enjoyed your holiday?</h2>
+        <p>You will be amazed if you take part in this sailing Komodo island tour package. So it is also mandatory for you, besides enjoying Komodo tourism on Komodo Island, you also have to taste the marine tourism. The beautiful waters of Komodo will make you meet many travelers from other countries.</p>
+        <a href="#">Read More</a>
+      </div>
+    </div>
+  </section>
+  <!-- holiday part end -->
+
+  <!-- Bromo part start -->
+  <section class="pahar">
+    <div class="Bromo">
+      <div class="pahar-content">
+        <h5>Bromo</h5>
+        <h2>Steady your steps, we will climb together!</h2>
+        <p>Enjoying the vast expanse of the sea of sand, witnessing the splendor of Mount Semeru that soars into the sky, and gazing at the beauty of the sun moving out of its bed or otherwise enjoying the dim twilight from the Bromo ridge is an unforgettable experience when visiting Bromo.</p>
+        <a href="#">Read More</a>
+      </div>
+    </div>
+  </section>
+  <!-- Bromo part end -->
+
+ <!-- water part start -->
+<section class="water">
+  <div class="container water-gallery">
+    <!-- First image -->
+    <div class="water-card">
+      <img src="./pictures/pani 1.png" alt="Water Image 1">
+    </div>
+
+    <!-- Middle image with hover text -->
+    <div class="water-card hover-card">
+      <img src="./pictures/pani 2.png" alt="Water Image 2">
+      <div class="overlay">
+        <h3>Explore</h3>
+        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. It has survived not only five centuries.</p>
+        <a href="#">Click Here</a>
+      </div>
+    </div>
+
+    <!-- Third image -->
+    <div class="water-card">
+      <img src="./pictures/pani 3.png" alt="Water Image 3">
+    </div>
+  </div>
+</section>
+<!-- water part end -->
+
+
+  <!-- culture part start -->
+  <section class="culture">
+    <div class="container culture_content">
+      <img src="./pictures/culture girl.jpg" alt="Culture Image">
+      <div>
+        <h4>Indonesian Culture</h4>
+        <h1>Our culture here is very friendly to people</h1>
+        <p>Known for politeness, manners and gentleness. This becomes a characteristic when they mingle with other tribes and become basic traits that are passed down by their ancestors.</p>
+        <a href="#">Read More</a>
+      </div>
+    </div>
+  </section>
+  <!-- culture part end -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toury's</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #000;
+      color: white;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* Centered Images Section */
+    .gallery {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 30px;
+      padding: 40px 0;
+    }
+
+    .card {
+      position: relative;
+      width: 300px;
+      height: 400px;
+      overflow: hidden;
+      border-radius: 10px;
+    }
+
+    .card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Hover text only on middle image */
+    .card.middle .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      opacity: 0;
+      transition: opacity 0.4s ease;
+      padding: 20px;
+    }
+
+    .card.middle:hover .overlay {
+      opacity: 1;
+    }
+
+    .overlay h2 {
+      font-size: 24px;
+      margin-bottom: 10px;
+      color: orange;
+    }
+
+    .overlay p {
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    .overlay a {
+      background: orange;
+      color: #000;
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    /* Footer */
+    footer {
+      background: #000;
+      padding: 50px 100px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+    }
+
+    .footer-left h1 {
+      font-size: 28px;
+      margin-bottom: 15px;
+    }
+
+    .footer-left p {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    .footer-left .social {
+      margin-top: 15px;
+    }
+
+    .footer-left .social a {
+      color: white;
+      margin-right: 10px;
+      font-size: 18px;
+      text-decoration: none;
+    }
+
+    .footer-column h3 {
+      margin-bottom: 15px;
+      color: orange;
+    }
+
+    .footer-column ul {
+      list-style: none;
+    }
+
+    .footer-column ul li {
+      margin-bottom: 10px;
+    }
+
+    .footer-column ul li a {
+      text-decoration: none;
+      color: white;
+      font-size: 14px;
+    }
+
+    .footer-right {
+      text-align: right;
+    }
+
+    .footer-right p {
+      margin-bottom: 15px;
+    }
+
+    .footer-right .btn {
+      background: orange;
+      color: #000;
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    .copyright {
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      background: #000;
+      border-top: 1px solid #222;
+    }
+  </style>
+</head>
+<body>
+
+
+  <footer class="foot">
+    <div class="footer-left">
+      <h1>Toury’s</h1>
+      <p>Let's Go On Vacation, Make Your Day</p>
+      <small>Terms & Conditions</small>
+      <div class="social">
+        <a href="#">🌐</a>
+        <a href="#">🐦</a>
+        <a href="#">📸</a>
+      </div>
+    </div>
+
+    <div class="footer-column">
+      <h3>Services</h3>
+      <ul>
+        <li><a href="#">Email Marketing</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Branding</a></li>
+        <li><a href="#">Offline</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>About</h3>
+      <ul>
+        <li><a href="#">Our Story</a></li>
+        <li><a href="#">Benefits</a></li>
+        <li><a href="#">Term</a></li>
+        <li><a href="#">Career</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>Help</h3>
+      <ul>
+        <li><a href="#">FAQS</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-right">
+      <p>Ready To Explore?</p>
+      <a href="#" class="btn">Get Started</a>
+    </div>
+  </footer>
+
+  <div class="copyright">
+    Copyright 2023 TOURY’s
+  </div>
+
+</body>
+</html>
+
+  
+
+</body>
+</html>
